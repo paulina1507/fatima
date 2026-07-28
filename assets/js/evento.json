@@ -1,0 +1,310 @@
+{
+  "schema_version": 1,
+  "slug": "xv-fatima-2026",
+  "template": "xv-arco-princess",
+  "tipo_evento": "xv",
+  "paquete": "armonia",
+  "evento": {
+    "fecha": "2026-09-12T13:00:00",
+    "host": {
+      "nombre": "Fátima"
+    }
+  },
+  "meta": {
+    "title": "Mis XV Años | Fátima",
+    "description": "Acompáñanos a celebrar mis XV años",
+    "lang": "es",
+    "favicon": "favicon.ico"
+  },
+  "logo": {
+    "type": "text",
+    "value": "Mis XV Fátima"
+  },
+  "media": {
+    "hero_background": "quinceañera.jpeg",
+    "presentacion": "princesa.svg",
+    "vestimenta_icon": "9.svg",
+    "galeria": [
+      "1.jpeg",
+      "2.jpeg",
+      "3.jpeg",
+      "4.jpeg",
+      "5.jpeg",
+      "6.jpeg"
+    ]
+  },
+  "audio": {
+    "enabled": true,
+    "src": "cancion.mp3",
+    "autoplay_on_open": true,
+    "loop": true,
+    "volume": 0.5,
+    "fade_in": true,
+    "icons": {
+      "play": "play.svg",
+      "pause": "pause.svg"
+    }
+  },
+  "opening": {
+    "enabled": true,
+    "phrase": {
+      "enabled": true,
+      "text": "Con mucha ilusión…",
+      "duration": 1400
+    },
+    "particles": {
+      "enabled": true,
+      "type": "sparkles",
+      "count": 14
+    },
+    "scroll_hint": {
+      "enabled": true,
+      "text": "Desliza para continuar"
+    }
+  },
+  "navbar": {
+    "enabled": true,
+    "logo": {
+      "use_global": true
+    },
+    "items": [
+      {
+        "id": "inicio",
+        "label": "Inicio",
+        "href": "#inicio"
+      },
+      {
+        "id": "ubicacion",
+        "label": "Lugar",
+        "href": "#ubicacion"
+      },
+      {
+        "id": "programa",
+        "label": "Programa",
+        "href": "#programa"
+      },
+      {
+        "id": "regalos",
+        "label": "Regalos",
+        "href": "#regalos"
+      },
+      {
+        "id": "vestimenta",
+        "label": "Vestimenta",
+        "href": "#vestimenta"
+      },
+      {
+        "id": "galeria",
+        "label": "Galería",
+        "href": "#galeria"
+      },
+      {
+        "id": "rsvp",
+        "label": "Asistencia",
+        "href": "#rsvp"
+      }
+    ]
+  },
+  "hero": {
+    "enabled": true,
+    "names": {
+      "festejada": "Mis XV Fatima"
+    },
+    "countdown_labels": {
+      "dias": "Días",
+      "horas": "Horas",
+      "minutos": "Minutos",
+      "segundos": "Segundos"
+    }
+  },
+  "presentacion": {
+    "enabled": true,
+    "titulo": "Tengo el honor de invitarte a celebrar mis XV",
+    "nombres": "FÁTIMA",
+    "frase": "Con la bendición de Dios y en compañía de mis seres queridos:",
+    "padres": {
+      "festejada": [
+        "Juan Manuel Trujillo Reyes",
+        "Eva Lucia Velázquez Fuentes"
+      ]
+    },
+    "padrinos": [
+      {
+        "nombre": "Iván Lenin Trujillo Reyes"
+      },
+      {
+        "nombre": "Mónica Gutiérrez Neocelo"
+      }
+    ],
+    "texto_final": "Este día marca una nueva etapa en mi vida y me encantaría compartirlo contigo.",
+    "labels": {
+      "padres": "Mis Padres",
+      "padrinos": "Mis Padrinos"
+    }
+  },
+  "ubicacion": {
+    "enabled": true,
+    "titulo": "Fecha y Ubicación",
+    "lugares": [
+      {
+        "enabled": true,
+        "tipo": "Ceremonia Religiosa",
+        "hora": "13:00 HRS",
+        "lugar": "Parroquia de la Santísima Trinidad",
+        "direccion": [
+          "Calle 6 Sur 2,",
+          "La Trinidad Tepango,",
+          "CP. 74365 Atlixco, Pue."
+        ],
+        "mapa": "https://maps.app.goo.gl/cd2yFYv6Wy1FSs9UA"
+      },
+      {
+        "enabled": true,
+        "tipo": "Recepción",
+        "hora": "14:30 HRS",
+        "lugar": "Salón Jardín El Relicario",
+        "direccion": [
+          "Calle La Soledad 6,",
+          "San Diego Acapulco,",
+          "CP. 74365 Atlixco, Pue."
+        ],
+        "mapa": "https://maps.app.goo.gl/ALnqYNm8CEidMiiz5"
+      }
+    ]
+  },
+  "programa": {
+    "enabled": true,
+    "titulo": "Programa del Evento",
+    "progress_steps": [
+      25,
+      50,
+      75,
+      100
+    ],
+    "items": [
+      {
+        "hora": "13:00 hrs",
+        "texto": "Ceremonia Religiosa",
+        "icono": "5.svg",
+        "lado": "right"
+      },
+      {
+        "hora": "14:30 hrs",
+        "texto": "Recepción",
+        "icono": "6.svg",
+        "lado": "left"
+      },
+      {
+        "hora": "17:00 hrs",
+        "texto": "Vals",
+        "icono": "8.svg",
+        "lado": "right"
+      },
+      {
+        "hora": "18:00 hrs",
+        "texto": "¡A bailar!",
+        "icono": "12.svg",
+        "lado": "left"
+      }
+    ]
+  },
+  "vestimenta": {
+    "enabled": true,
+    "titulo": "Código de Vestimenta",
+    "formal": "FORMAL / ETIQUETA",
+    "nota": "",
+    "labels": {
+      "mujeres": "Mujeres",
+      "hombres": "Hombres"
+    },
+    "mujeres": "Vestido largo o midi elegante",
+    "hombres": "Traje formal con camisa y corbata",
+    "inspo": {
+      "text": "",
+      "url": ""
+    }
+  },
+  "regalos": {
+    "enabled": true,
+    "titulo": "Sugerencia de Regalos",
+    "descripcion": "Tu presencia es el mejor regalo, pero si deseas tener un detalle conmigo, será bien recibido con mucho cariño.",
+    "items": [
+      {
+        "icono": "10.svg",
+        "label": "Lluvia de sobres"
+      }
+    ]
+  },
+  "galeria": {
+    "enabled": true,
+    "titulo": "Galería"
+  },
+  "rsvp": {
+    "enabled": true,
+    "mode": "panel",
+    "telefono": "",
+    "mensaje_base": "Hola, confirmo mi asistencia a los XV años de Fátima.",
+    "fecha_limite": "2026-08-31",
+    "qr": {
+      "enabled": false
+    },
+    "titulo": "Confirmar asistencia",
+    "texto": "Por favor confirma tu asistencia",
+    "nota": "Te agradeceremos confirmar tu asistencia lo antes posible.",
+    "pase": {
+      "enabled": true,
+      "label": "Pase para"
+    },
+    "mesa": {
+      "enabled": false,
+      "label": "Mesa"
+    },
+    "botones": {
+      "si": "Sí, asistiré",
+      "no": "Lo siento, no podremos asistir"
+    },
+    "final": {
+      "titulo": "¡Gracias por confirmar tu asistencia!",
+      "texto": "Hemos reservado estos lugares en su honor.",
+      "firma": "Mis XV Fátima"
+    }
+  },
+  "editorial": {
+    "hero": {
+      "enabled": false,
+      "text": "Hoy celebro una nueva etapa en mi vida"
+    },
+    "presentacion": {
+      "enabled": false,
+      "text": "Gracias a quienes me han acompañado siempre"
+    },
+    "ubicacion": {
+      "enabled": false,
+      "text": "Los lugares donde celebraremos este día"
+    },
+    "programa": {
+      "enabled": false,
+      "text": "Cada momento tiene su magia"
+    },
+    "vestimenta": {
+      "enabled": false,
+      "text": "Una ocasión para brillar"
+    },
+    "regalos": {
+      "enabled": false,
+      "text": "Lo más importante para mí es compartir este día contigo"
+    },
+    "galeria": {
+      "enabled": true,
+      "text": "Momentos que forman mi historia"
+    },
+    "rsvp": {
+      "enabled": false,
+      "text": "Acompáñanos en este día especial"
+    }
+  },
+  "footer": {
+    "enabled": true,
+    "text": "Diseñado con amor por"
+  }
+}
