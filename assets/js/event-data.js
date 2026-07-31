@@ -102,7 +102,7 @@ fetch("assets/js/evento.json")
       if (musicToggle && musicIcon) {
         musicToggle.addEventListener("click", () => {
           if (audio.paused) {
-            audio.play().catch(() => {});
+            audio.play().catch(() => { });
             musicIcon.src = `assets/img/${data.audio.icons.pause}`;
           } else {
             audio.pause();
@@ -286,18 +286,16 @@ fetch("assets/js/evento.json")
               <h3 class="ubicacion-subtitle">${lugar.tipo}</h3>
               <div class="ubicacion-hora">${lugar.hora}</div>
               <div class="ubicacion-lugar">${lugar.lugar}</div>
-              ${
-                lugar.direccion?.length
-                  ? `<div class="ubicacion-direccion">${lugar.direccion.join(
-                      "<br>",
-                    )}</div>`
-                  : ""
-              }
-              ${
-                lugar.mapa
-                  ? `<a href="${lugar.mapa}" target="_blank" class="btn-ubicacion">VER UBICACIÓN</a>`
-                  : ""
-              }
+              ${lugar.direccion?.length
+              ? `<div class="ubicacion-direccion">${lugar.direccion.join(
+                "<br>",
+              )}</div>`
+              : ""
+            }
+              ${lugar.mapa
+              ? `<a href="${lugar.mapa}" target="_blank" class="btn-ubicacion">VER UBICACIÓN</a>`
+              : ""
+            }
             </div>
           `,
           );
@@ -342,26 +340,53 @@ fetch("assets/js/evento.json")
 
       // Icono
       const icon = document.getElementById("vestimenta-icon");
+
       if (icon && data.media?.vestimenta_icon) {
         icon.src = `assets/img/${data.media.vestimenta_icon}`;
       }
 
-      // 👉 LABELS
-      setText("vestimenta-label-mujeres", v.labels?.mujeres || "Mujeres");
-      setText("vestimenta-label-hombres", v.labels?.hombres || "Hombres");
-
-      // 👉 CONTENIDO
+      // Formal y nota
       setHTML("vestimenta-formal", v.formal || "");
       setText("vestimenta-nota", v.nota || "");
-      setHTML("vestimenta-mujeres", v.mujeres || "");
-      setHTML("vestimenta-hombres", v.hombres || "");
 
-      // 👉 BOTÓN PINTEREST
+      // Bloques de mujeres y hombres
+      const mujeresEl = document.getElementById("vestimenta-mujeres");
+      const hombresEl = document.getElementById("vestimenta-hombres");
+
+      const bloqueMujeres = mujeresEl?.closest(".dress-block");
+      const bloqueHombres = hombresEl?.closest(".dress-block");
+
+      const tieneMujeres = Boolean(v.mujeres?.trim());
+      const tieneHombres = Boolean(v.hombres?.trim());
+
+      if (tieneMujeres) {
+        setText(
+          "vestimenta-label-mujeres",
+          v.labels?.mujeres?.trim() || "Mujeres"
+        );
+
+        setHTML("vestimenta-mujeres", v.mujeres);
+      } else {
+        bloqueMujeres?.remove();
+      }
+
+      if (tieneHombres) {
+        setText(
+          "vestimenta-label-hombres",
+          v.labels?.hombres?.trim() || "Hombres"
+        );
+
+        setHTML("vestimenta-hombres", v.hombres);
+      } else {
+        bloqueHombres?.remove();
+      }
+
+      // Botón de inspiración
       const inspoBtn = document.getElementById("vestimenta-inspo");
 
-      if (inspoBtn && v.inspo?.url) {
+      if (inspoBtn && v.inspo?.url?.trim()) {
         inspoBtn.href = v.inspo.url;
-        inspoBtn.textContent = v.inspo.text || "Ver inspiración";
+        inspoBtn.textContent = v.inspo.text?.trim() || "Ver inspiración";
         inspoBtn.style.display = "inline-flex";
       } else if (inspoBtn) {
         inspoBtn.style.display = "none";
@@ -369,6 +394,7 @@ fetch("assets/js/evento.json")
     } else {
       removeSection("vestimenta");
     }
+    
     /* ================= REGALOS ================= */
 
     if (isEnabled(data.regalos)) {

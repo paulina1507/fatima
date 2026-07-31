@@ -2898,3 +2898,24 @@ body.footer-ready .music-btn {
   transform: rotate(6deg) scale(0.8);
   opacity: 0.16;
 }
+
+.arco-foto{
+    padding:0;
+    overflow:hidden;
+    min-height:680px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.arco-foto img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+.arco-foto::before{
+    display: none;
+}

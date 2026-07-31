@@ -95,7 +95,7 @@
       },
       {
         "id": "galeria",
-        "label": "Galería",
+        "label": "Galeria",
         "href": "#galeria"
       },
       {
@@ -144,7 +144,7 @@
   },
   "ubicacion": {
     "enabled": true,
-    "titulo": "Fecha y Ubicación",
+    "titulo": "Fecha y Ubicacion",
     "lugares": [
       {
         "enabled": true,
@@ -211,14 +211,14 @@
   "vestimenta": {
     "enabled": true,
     "titulo": "Código de Vestimenta",
-    "formal": "FORMAL / ETIQUETA",
+    "formal": "FORMAL CASUAL",
     "nota": "",
     "labels": {
-      "mujeres": "Mujeres",
-      "hombres": "Hombres"
+      "mujeres": "",
+      "hombres": ""
     },
-    "mujeres": "Vestido largo o midi elegante",
-    "hombres": "Traje formal con camisa y corbata",
+    "mujeres": "",
+    "hombres": "",
     "inspo": {
       "text": "",
       "url": ""
@@ -237,7 +237,7 @@
   },
   "galeria": {
     "enabled": true,
-    "titulo": "Galería"
+    "titulo": "Galeria"
   },
   "rsvp": {
     "enabled": true,
